@@ -36,7 +36,7 @@
 		"ai": "^5.0.188",
 		"date-fns": "^4.1.0",
 		"date-fns-tz": "^3.2.0",
-		"feed": "^5.2.1",
+		"feed": "^6.0.0",
 		"graphql": "^16.14.0",
 		"http-status-codes": "^2.3.0",
 		"lodash.debounce": "^4.0.8",
