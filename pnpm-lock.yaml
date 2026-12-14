@@ -40,8 +40,8 @@ importers:
   .:
     dependencies:
       '@ai-sdk/google-vertex':
-        specifier: ^3.0.137
-        version: 3.0.137(zod@4.6.7)
+        specifier: ^5.0.155
+        version: 5.0.155(zod@4.6.7)
       '@ai-sdk/react':
         specifier: ^2.0.190
         version: 2.0.190(react@19.2.6)(zod@4.6.7)
@@ -217,9 +217,9 @@ importers:
 
 packages:
 
-  '@ai-sdk/anthropic@2.0.79':
-    resolution: {integrity: sha512-K0U09FPDO1kmLPjRLXFcNSvmnKHJBMARCb8r3Ulw7wU6/+Zh9djWcFDiPPNsklg6yAezcdLTcYPszgWJJ6iOTA==}
-    engines: {node: '>=18'}
+  '@ai-sdk/anthropic@4.0.115':
+    resolution: {integrity: sha512-nd/XnhfAjEYKOPICV+hZC0eUepfevSaMp9d7n90+Fc1KZomO/7gqafrowbmyTx2i29+8S4OTJNW8nNIxUG3keg==}
+    engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
@@ -229,27 +229,33 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/google-vertex@3.0.137':
-    resolution: {integrity: sha512-vDtCmwMy4CzVsv3PESmkE96qDSqnsArDDEc22eggujZI/WxmIeKa+8vyUYjJUx9HZLOCPo7HhYDXjH0R2mcM+Q==}
-    engines: {node: '>=18'}
+  '@ai-sdk/google-vertex@5.0.155':
+    resolution: {integrity: sha512-LkyO3rkXTTpmLK56EFdClZ18zbqeBwjtJRcdgTjZvGNlB1f1zmIHq6TcNqIlcc4FEpIbJee5SvaoNzkjYKG3qQ==}
+    engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/google@2.0.72':
-    resolution: {integrity: sha512-BjDY6l+rV4CmHKjZe4H0uRXW3M2o+g7PaYM8oFpW+9PP1qKNEybnJ6//Si7BSf6DT+86dKARrtEl09lxSSaMaA==}
-    engines: {node: '>=18'}
+  '@ai-sdk/google@4.0.133':
+    resolution: {integrity: sha512-CaDwHTJzwNpqmAmw3ioUUonFKXwA9BYGoJTNywSkPQv0X2AaTlnGY+Mxob6XgqtVgYEdM6Mh6Mb4U9e66YW3pg==}
+    engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/openai-compatible@1.0.39':
-    resolution: {integrity: sha512-001hdQPPXxYBWrz5d+eAmBVYmwzsB+guIey1DFXi1ZEE5H3j7fRrhPpX55MdM9Fle2DS7WZ8b3qkumCIWE92YQ==}
-    engines: {node: '>=18'}
+  '@ai-sdk/openai-compatible@3.0.100':
+    resolution: {integrity: sha512-cPZRe2sRVGM3l6Zhq3D71ye6dpv8EFR86gruEDisVWHPV+Y7BSRZtThXUQURCnqtPvT+qJhjd+cIiZ1Yu2pMlg==}
+    engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
   '@ai-sdk/provider-utils@3.0.42':
     resolution: {integrity: sha512-5DMgJ2HD4rR6mvoc7mqeW5roLHTTqDKNkGuLOWnF0+UCOu96xqPFMy3RbGKYAYDh5YhkwGBdbV7f6xSkLxzGXw==}
     engines: {node: '>=18'}
+    peerDependencies:
+      zod: ^3.25.76 || ^4.1.8
+
+  '@ai-sdk/provider-utils@5.0.88':
+    resolution: {integrity: sha512-uo+8dBXdAMFSszHEKz29N3iY8WtK5fQQytcw4DDXPAfxq8vCfmVfq7bOJiAJpRCfBTihQKWVQd2Pc/2UTuctEg==}
+    engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
@@ -260,6 +266,10 @@ packages:
   '@ai-sdk/provider@2.0.5':
     resolution: {integrity: sha512-cmG40u10QFEUrYXWYom6Lo6DLR+pND3wWABTTT9Nf7zg9F7BD46KNj+STekndp9Kg5ZAIPA0WxmTI0IwRvKvvQ==}
     engines: {node: '>=18'}
+
+  '@ai-sdk/provider@4.0.40':
+    resolution: {integrity: sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA==}
+    engines: {node: '>=22'}
 
   '@ai-sdk/react@2.0.190':
     resolution: {integrity: sha512-B4vTP1bYjrz1ex9IlXNnB8FhyNxB7U3BW4htEdS/qeecpuMW1xFCTmIHcQVE6itUsg73YHY9FSgc6rnRz/gakw==}
@@ -1505,6 +1515,9 @@ packages:
     resolution: {integrity: sha512-mrqmz7Ldp5d150oIQdoMvMRFtWXHZbkoeOYKpxPOeo2EwNldkU5zQSkU196/Z7nFvMNKr9yMt+OgnpWTIZvpcg==}
     engines: {node: '>=18.12.0', npm: '>=8.19.2'}
 
+  '@workflow/serde@4.1.0':
+    resolution: {integrity: sha512-pav4F2BoirECWR7Nf1TKt+2eETcBj7jj4cBefQ8VXQCA6NPkaKeLfj/zMgi+3zYV5ZIBT4GuUiphsj0/b9hPQQ==}
+
   '@wpengine/atlas-next@3.0.3':
     resolution: {integrity: sha512-uXNxiZbTxzwljNdpkOdzoTnAuUMuLh1J+iuKRGt9tJ6Ml5YRMV2M0aM/MYaTw44uyZbS5r2OojoO9C5eMGeC0w==}
     engines: {node: '>=18.0.0'}
@@ -2543,6 +2556,10 @@ packages:
     resolution: {integrity: sha512-70QWGkr4snxr0OXLRWsFLeRBIRPuQOvt4s8QYjmUlmlkyTZkRqS7EDVRZtzU3TiyDbXSzaOeF0XUKy8PchzukQ==}
     engines: {node: '>=18.0.0'}
 
+  eventsource-parser@3.1.1:
+    resolution: {integrity: sha512-EKN1vKAMcZ8MlYMpaNuxN6R9yakzH6uajHcHVTqWJzvu5pWw9DyhbP35HH8MVBQ+dZjAfDxk+A8NiR9KWaXiyQ==}
+    engines: {node: '>=18.0.0'}
+
   extend@3.0.2:
     resolution: {integrity: sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g==}
 
@@ -2669,13 +2686,13 @@ packages:
   functions-have-names@1.2.3:
     resolution: {integrity: sha512-xckBUXyTIqT97tq2x2AMb+g163b5JFysYk0x4qxNFwbfQkmNZoiRHb6sPzI9/QV33WeuvVYBUIiD4NzNIyqaRQ==}
 
-  gaxios@7.1.4:
-    resolution: {integrity: sha512-bTIgTsM2bWn3XklZISBTQX7ZSddGW+IO3bMdGaemHZ3tbqExMENHLx6kKZ/KlejgrMtj8q7wBItt51yegqalrA==}
-    engines: {node: '>=18'}
+  gaxios@8.3.3:
+    resolution: {integrity: sha512-zqPbbtW5bAOZ8BRjS7bxj5VG7PBY5PwKRxpku9NplLqAPmYMoXExL1KOdaK5fHvwRETu3bPplLEsFGDdUUlrpw==}
+    engines: {node: '>=22'}
 
-  gcp-metadata@8.1.2:
-    resolution: {integrity: sha512-zV/5HKTfCeKWnxG0Dmrw51hEWFGfcF2xiXqcA3+J90WDuP0SvoiSO5ORvcBsifmx/FoIjgQN3oNOGaQ5PhLFkg==}
-    engines: {node: '>=18'}
+  gcp-metadata@9.2.3:
+    resolution: {integrity: sha512-d2OI/dJJ3IIaeOz3c9jvr5j5G5beI5fQzbgilNiWhDKGwvJN9o10Qub70NkbF6PNJSUoNKZ77JKYGz0Fs4+9Lg==}
+    engines: {node: '>=22'}
 
   generator-function@2.0.1:
     resolution: {integrity: sha512-SFdFmIJi+ybC0vjlHN0ZGVGHc3lgE0DxPAT0djjVg+kjOnSqclqmj0KQ7ykTOLP6YxoqOvuAODGdcHJn+43q3g==}
@@ -2753,13 +2770,13 @@ packages:
   globrex@0.1.2:
     resolution: {integrity: sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==}
 
-  google-auth-library@10.6.2:
-    resolution: {integrity: sha512-e27Z6EThmVNNvtYASwQxose/G57rkRuaRbQyxM2bvYLLX/GqWZ5chWq2EBoUchJbCc57eC9ArzO5wMsEmWftCw==}
-    engines: {node: '>=18'}
+  google-auth-library@11.3.4:
+    resolution: {integrity: sha512-RaYCDoeYIIFTRgH8hesSxqLrmtC2l+DB3cSCS/SN1TPGjI2VpPdJmF3bfRLUn8VvP/4I2Af9fsktw2f9SvVSVg==}
+    engines: {node: '>=22'}
 
-  google-logging-utils@1.1.3:
-    resolution: {integrity: sha512-eAmLkjDjAFCVXg7A1unxHsLf961m6y17QFqXqAXGj/gVkKFrEICfStRfwUlGNfeCEjNRa32JEWOUTlYXPyyKvA==}
-    engines: {node: '>=14'}
+  google-logging-utils@2.3.0:
+    resolution: {integrity: sha512-LddFcBQB6H6RQKWRuhMSxLZ1SjWe/TkzN128IMBJhDRczZeQLLCZ4sqUbrAeXhcLhosVErU/j2Ba+oi3Snw7zA==}
+    engines: {node: '>=22'}
 
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
@@ -5061,10 +5078,10 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/anthropic@2.0.79(zod@4.6.7)':
+  '@ai-sdk/anthropic@4.0.115(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 2.0.3
-      '@ai-sdk/provider-utils': 3.0.42(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.40
+      '@ai-sdk/provider-utils': 5.0.88(zod@4.6.7)
       zod: 4.6.7
 
   '@ai-sdk/gateway@2.0.89(zod@4.6.7)':
@@ -5074,28 +5091,28 @@ snapshots:
       '@vercel/oidc': 3.1.0
       zod: 4.6.7
 
-  '@ai-sdk/google-vertex@3.0.137(zod@4.6.7)':
+  '@ai-sdk/google-vertex@5.0.155(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/anthropic': 2.0.79(zod@4.6.7)
-      '@ai-sdk/google': 2.0.72(zod@4.6.7)
-      '@ai-sdk/openai-compatible': 1.0.39(zod@4.6.7)
-      '@ai-sdk/provider': 2.0.3
-      '@ai-sdk/provider-utils': 3.0.42(zod@4.6.7)
-      google-auth-library: 10.6.2
+      '@ai-sdk/anthropic': 4.0.115(zod@4.6.7)
+      '@ai-sdk/google': 4.0.133(zod@4.6.7)
+      '@ai-sdk/openai-compatible': 3.0.100(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.40
+      '@ai-sdk/provider-utils': 5.0.88(zod@4.6.7)
+      google-auth-library: 11.3.4
       zod: 4.6.7
     transitivePeerDependencies:
       - supports-color
 
-  '@ai-sdk/google@2.0.72(zod@4.6.7)':
+  '@ai-sdk/google@4.0.133(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 2.0.3
-      '@ai-sdk/provider-utils': 3.0.42(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.40
+      '@ai-sdk/provider-utils': 5.0.88(zod@4.6.7)
       zod: 4.6.7
 
-  '@ai-sdk/openai-compatible@1.0.39(zod@4.6.7)':
+  '@ai-sdk/openai-compatible@3.0.100(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 2.0.3
-      '@ai-sdk/provider-utils': 3.0.42(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.40
+      '@ai-sdk/provider-utils': 5.0.88(zod@4.6.7)
       zod: 4.6.7
 
   '@ai-sdk/provider-utils@3.0.42(zod@4.6.7)':
@@ -5106,11 +5123,23 @@ snapshots:
       undici: 6.29.1
       zod: 4.6.7
 
+  '@ai-sdk/provider-utils@5.0.88(zod@4.6.7)':
+    dependencies:
+      '@ai-sdk/provider': 4.0.40
+      '@standard-schema/spec': 1.1.0
+      '@workflow/serde': 4.1.0
+      eventsource-parser: 3.1.1
+      zod: 4.6.7
+
   '@ai-sdk/provider@2.0.3':
     dependencies:
       json-schema: 0.4.0
 
   '@ai-sdk/provider@2.0.5':
+    dependencies:
+      json-schema: 0.4.0
+
+  '@ai-sdk/provider@4.0.40':
     dependencies:
       json-schema: 0.4.0
 
@@ -6476,6 +6505,8 @@ snapshots:
     dependencies:
       change-case: 4.1.2
 
+  '@workflow/serde@4.1.0': {}
+
   '@wpengine/atlas-next@3.0.3(next@15.5.28(@babel/core@7.29.7)(@opentelemetry/api@1.9.0)(react-dom@19.2.6(react@19.2.6))(react@19.2.6))(node-fetch@3.3.2)':
     dependencies:
       '@wpengine/edge-cache': 1.3.5
@@ -7786,6 +7817,8 @@ snapshots:
 
   eventsource-parser@3.0.8: {}
 
+  eventsource-parser@3.1.1: {}
+
   extend@3.0.2: {}
 
   fast-content-type-parse@3.0.0: {}
@@ -7921,7 +7954,7 @@ snapshots:
 
   functions-have-names@1.2.3: {}
 
-  gaxios@7.1.4:
+  gaxios@8.3.3:
     dependencies:
       extend: 3.0.2
       https-proxy-agent: 7.0.6
@@ -7929,10 +7962,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gcp-metadata@8.1.2:
+  gcp-metadata@9.2.3:
     dependencies:
-      gaxios: 7.1.4
-      google-logging-utils: 1.1.3
+      gaxios: 8.3.3
+      google-logging-utils: 2.3.0
       json-bigint: 1.0.0
     transitivePeerDependencies:
       - supports-color
@@ -8022,18 +8055,18 @@ snapshots:
 
   globrex@0.1.2: {}
 
-  google-auth-library@10.6.2:
+  google-auth-library@11.3.4:
     dependencies:
       base64-js: 1.5.1
       ecdsa-sig-formatter: 1.0.11
-      gaxios: 7.1.4
-      gcp-metadata: 8.1.2
-      google-logging-utils: 1.1.3
+      gaxios: 8.3.3
+      gcp-metadata: 9.2.3
+      google-logging-utils: 2.3.0
       jws: 4.0.1
     transitivePeerDependencies:
       - supports-color
 
-  google-logging-utils@1.1.3: {}
+  google-logging-utils@2.3.0: {}
 
   gopd@1.2.0: {}
 

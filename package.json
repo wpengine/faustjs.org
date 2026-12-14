@@ -20,7 +20,7 @@
 		"prepare": "husky"
 	},
 	"dependencies": {
-		"@ai-sdk/google-vertex": "^3.0.137",
+		"@ai-sdk/google-vertex": "^5.0.155",
 		"@ai-sdk/react": "^2.0.190",
 		"@apollo/client": "^3.14.0",
 		"@faustwp/blocks": "^6.1.14",
